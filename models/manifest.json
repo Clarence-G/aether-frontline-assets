@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "allSelfAuthored": true,
+  "generator": "Blender 4.2 bpy Python (Mochi & subagents)",
+  "roles": {
+    "hero": {
+      "file": "hero.glb",
+      "label": "林川队长",
+      "sizeBytes": 2616936,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "soldier": {
+      "file": "soldier.glb",
+      "label": "海军蓝特种兵",
+      "sizeBytes": 2112620,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_0": {
+      "file": "zombies/z0.glb",
+      "label": "衬衫行尸",
+      "sizeBytes": 1093776,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_1": {
+      "file": "zombies/z1.glb",
+      "label": "23号狂奔球员",
+      "sizeBytes": 1139888,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_2": {
+      "file": "zombies/z2.glb",
+      "label": "肿胀屠夫围裙丧尸",
+      "sizeBytes": 1114112,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_3": {
+      "file": "zombies/z3.glb",
+      "label": "焊工燃料瓶丧尸",
+      "sizeBytes": 1218368,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_4": {
+      "file": "zombies/z4.glb",
+      "label": "失控警员",
+      "sizeBytes": 1264476,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_5": {
+      "file": "zombies/z5.glb",
+      "label": "利爪骨刺突变体",
+      "sizeBytes": 1416980,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_6": {
+      "file": "zombies/z6.glb",
+      "label": "安全帽反光工人",
+      "sizeBytes": 1373080,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_7": {
+      "file": "zombies/z7.glb",
+      "label": "吐酸白大褂医师",
+      "sizeBytes": 1446296,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_8": {
+      "file": "zombies/z8.glb",
+      "label": "焦黑消防员",
+      "sizeBytes": 1463500,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "zombie_9": {
+      "file": "zombies/z9.glb",
+      "label": "尖啸酒红裙女尸",
+      "sizeBytes": 1470660,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "boss_0": {
+      "file": "bosses/b0.glb",
+      "label": "重刑囚徒",
+      "sizeBytes": 3803116,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "boss_1": {
+      "file": "bosses/b1.glb",
+      "label": "染血屠夫",
+      "sizeBytes": 3689288,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "boss_2": {
+      "file": "bosses/b2.glb",
+      "label": "疫病护士",
+      "sizeBytes": 5044660,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "boss_3": {
+      "file": "bosses/b3.glb",
+      "label": "溺亡巨尸",
+      "sizeBytes": 4903440,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "boss_4": {
+      "file": "bosses/b4.glb",
+      "label": "失守上校",
+      "sizeBytes": 3616688,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "dynamo_boss": {
+      "file": "bosses/dynamo.glb",
+      "label": "断电督工",
+      "sizeBytes": 4693716,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_0": {
+      "file": "weapons/w0_pistol.glb",
+      "label": "手枪",
+      "sizeBytes": 248984,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_1": {
+      "file": "weapons/w1_ar.glb",
+      "label": "自动步枪",
+      "sizeBytes": 461028,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_2": {
+      "file": "weapons/w2_smg.glb",
+      "label": "冲锋枪",
+      "sizeBytes": 282536,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_3": {
+      "file": "weapons/w3_shotgun.glb",
+      "label": "霰弹枪",
+      "sizeBytes": 345400,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_4": {
+      "file": "weapons/w4_sniper.glb",
+      "label": "狙击枪",
+      "sizeBytes": 421284,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_5": {
+      "file": "weapons/w5_minigun.glb",
+      "label": "加特林",
+      "sizeBytes": 446016,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_6": {
+      "file": "weapons/w6_rocket.glb",
+      "label": "火箭筒",
+      "sizeBytes": 298156,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_7": {
+      "file": "weapons/w7_flamer.glb",
+      "label": "火焰喷射器",
+      "sizeBytes": 393200,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_8": {
+      "file": "weapons/w8_railgun.glb",
+      "label": "电磁枪",
+      "sizeBytes": 439520,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "weapon_9": {
+      "file": "weapons/w9_laser.glb",
+      "label": "激光炮",
+      "sizeBytes": 389768,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "vehicle_0": {
+      "file": "vehicles/v0.glb",
+      "label": "武装越野车",
+      "sizeBytes": 1886872,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "vehicle_1": {
+      "file": "vehicles/v1.glb",
+      "label": "机枪皮卡",
+      "sizeBytes": 1782812,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "vehicle_2": {
+      "file": "vehicles/v2.glb",
+      "label": "装甲运兵车",
+      "sizeBytes": 1398848,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "vehicle_3": {
+      "file": "vehicles/v3.glb",
+      "label": "主战坦克",
+      "sizeBytes": 2189364,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "vehicle_4": {
+      "file": "vehicles/v4.glb",
+      "label": "火箭发射车",
+      "sizeBytes": 2763884,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "vehicle_5": {
+      "file": "vehicles/v5.glb",
+      "label": "武装直升机",
+      "sizeBytes": 1435016,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "vehicle_6": {
+      "file": "vehicles/v6.glb",
+      "label": "破障战车",
+      "sizeBytes": 2059844,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "decor_0": {
+      "file": "cars/car_sedan.glb",
+      "label": "民用轿车",
+      "sizeBytes": 1209100,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "decor_1": {
+      "file": "cars/car_taxi.glb",
+      "label": "出租车",
+      "sizeBytes": 1276688,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    },
+    "decor_2": {
+      "file": "cars/car_suv.glb",
+      "label": "城市SUV",
+      "sizeBytes": 1328656,
+      "origin": "Mochi 100% Blender bpy 纯代码自搓建模"
+    }
+  }
+}
